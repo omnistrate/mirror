@@ -61,6 +61,16 @@ jobs:
       packages: write
       contents: read
 
+  mirror-alpine-k8s:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/alpine/k8s
+      tag: 1.35.10
+      target_package: ${{ github.repository_owner }}/alpine-k8s
+    permissions:
+      packages: write
+      contents: read
+
   mirror-local-path-provisioner:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
