@@ -55,7 +55,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/alpine/kubectl
-      tag: 1.37.2
+      tag: 1.37.3
       target_package: ${{ github.repository_owner }}/kubectl
     permissions:
       packages: write
@@ -85,7 +85,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/amazon/aws-cli
-      tag: 2.39.6
+      tag: 2.42.7
       target_package: ${{ github.repository_owner }}/aws-cli
     permissions:
       packages: write
