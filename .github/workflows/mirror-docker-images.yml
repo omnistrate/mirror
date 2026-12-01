@@ -827,3 +827,93 @@ jobs:
     permissions:
       packages: write
       contents: read
+
+  mirror-k8ssandra-operator:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/k8ssandra/k8ssandra-operator
+      tag: "v1.34.0"
+      target_package: ${{ github.repository_owner }}/k8ssandra-operator
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cass-operator:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/k8ssandra/cass-operator
+      tag: "v1.33.1"
+      target_package: ${{ github.repository_owner }}/cass-operator
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-k8ssandra-client-0-9-0:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/k8ssandra/k8ssandra-client
+      tag: "v0.9.0"
+      target_package: ${{ github.repository_owner }}/k8ssandra-client
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-k8ssandra-client-0-9-2:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/k8ssandra/k8ssandra-client
+      tag: "v0.9.2"
+      target_package: ${{ github.repository_owner }}/k8ssandra-client
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cassandra-system-logger:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: ghcr.io/k8ssandra/system-logger
+      tag: "v1.33.1"
+      target_package: ${{ github.repository_owner }}/cassandra-system-logger
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cass-management-api-5-0-9:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: ghcr.io/k8ssandra/cass-management-api
+      tag: "5.0.9-ubi"
+      target_package: ${{ github.repository_owner }}/cass-management-api
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cass-management-api-5-0-8:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: ghcr.io/k8ssandra/cass-management-api
+      tag: "5.0.8-ubi"
+      target_package: ${{ github.repository_owner }}/cass-management-api
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cassandra-medusa:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/k8ssandra/medusa
+      tag: "0.31.1"
+      target_package: ${{ github.repository_owner }}/cassandra-medusa
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-cassandra-reaper:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/thelastpickle/cassandra-reaper
+      tag: "5.1.0"
+      target_package: ${{ github.repository_owner }}/cassandra-reaper
+    permissions:
+      packages: write
+      contents: read
