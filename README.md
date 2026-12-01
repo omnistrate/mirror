@@ -30,6 +30,8 @@
 - https://quay.io/jetstack/cert-manager-cainjector → `cert-manager-cainjector` (tags: v1.20.1)
 - https://quay.io/jetstack/cert-manager-startupapicheck → `cert-manager-startupapicheck` (tags: v1.20.1)
 - https://quay.io/jetstack/cert-manager-acmesolver → `cert-manager-acmesolver` (tags: v1.20.1)
+- https://quay.io/strimzi/operator → `strimzi-operator` (tags: 1.3.1)
+- https://quay.io/strimzi/kafka → `strimzi-kafka` (tags: 1.3.1-kafka-4.3.2, 1.3.1-kafka-4.2.2)
 - https://hub.docker.com/r/nginx/nginx-ingress → `nginx-ingress` (tags: 5.8.0)
 - https://quay.io/prometheus-operator/prometheus-operator → `prometheus-operator` (tags: v0.90.1)
 - https://quay.io/prometheus-operator/prometheus-config-reloader → `prometheus-config-reloader` (tags: v0.90.1)
