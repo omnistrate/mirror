@@ -777,3 +777,53 @@ jobs:
     permissions:
       packages: write
       contents: read
+
+  mirror-clickhouse-operator:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/altinity/clickhouse-operator
+      tag: "0.27.4"
+      target_package: ${{ github.repository_owner }}/clickhouse-operator
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-clickhouse-metrics-exporter:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/altinity/metrics-exporter
+      tag: "0.27.4"
+      target_package: ${{ github.repository_owner }}/clickhouse-metrics-exporter
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-clickhouse-server-26-8-51-4:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/clickhouse/clickhouse-server
+      tag: "26.8.51.4"
+      target_package: ${{ github.repository_owner }}/clickhouse-server
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-clickhouse-server-26-3-76-2:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/clickhouse/clickhouse-server
+      tag: "26.3.76.2"
+      target_package: ${{ github.repository_owner }}/clickhouse-server
+    permissions:
+      packages: write
+      contents: read
+
+  mirror-clickhouse-backup:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: docker.io/altinity/clickhouse-backup
+      tag: "2.8.3"
+      target_package: ${{ github.repository_owner }}/clickhouse-backup
+    permissions:
+      packages: write
+      contents: read
