@@ -36,6 +36,7 @@
 - https://hub.docker.com/r/altinity/metrics-exporter → `clickhouse-metrics-exporter` (tags: 0.27.4)
 - https://hub.docker.com/r/clickhouse/clickhouse-server → `clickhouse-server` (tags: 26.8.51.4, 26.3.76.2)
 - https://hub.docker.com/r/altinity/clickhouse-backup → `clickhouse-backup` (tags: 2.8.3)
+- https://quay.io/prometheus/mysqld-exporter → `mysqld-exporter` (tags: v0.21.0)
 - https://hub.docker.com/r/k8ssandra/k8ssandra-operator → `k8ssandra-operator` (tags: v1.34.0)
 - https://hub.docker.com/r/k8ssandra/cass-operator → `cass-operator` (tags: v1.33.1)
 - https://hub.docker.com/r/k8ssandra/k8ssandra-client → `k8ssandra-client` (tags: v0.9.0, v0.9.2)
