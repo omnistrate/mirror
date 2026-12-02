@@ -917,3 +917,13 @@ jobs:
     permissions:
       packages: write
       contents: read
+
+  mirror-mysqld-exporter:
+    uses: ./.github/workflows/mirror-docker-image.yml
+    with:
+      source_image: quay.io/prometheus/mysqld-exporter
+      tag: "v0.21.0"
+      target_package: ${{ github.repository_owner }}/mysqld-exporter
+    permissions:
+      packages: write
+      contents: read
