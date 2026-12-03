@@ -9,7 +9,7 @@
 - https://hub.docker.com/r/alpine/kubectl (tags: 1.37.3)
 - https://hub.docker.com/r/alpine/k8s → `alpine-k8s` (tags: 1.35.10)
 - https://hub.docker.com/r/rancher/local-path-provisioner → `local-path-provisioner` (tags: v0.0.31)
-- https://hub.docker.com/r/amazon/aws-cli (tags: 2.42.7)
+- https://hub.docker.com/r/amazon/aws-cli (tags: 2.43.2)
 - https://hub.docker.com/r/bitnami/postgresql → `bitnami-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/postgresql → `bitnamisecure-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `bitnamisecure-redis` (tags: latest)
