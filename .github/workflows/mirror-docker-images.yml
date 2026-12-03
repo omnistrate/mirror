@@ -85,7 +85,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/amazon/aws-cli
-      tag: 2.42.7
+      tag: 2.43.2
       target_package: ${{ github.repository_owner }}/aws-cli
     permissions:
       packages: write
