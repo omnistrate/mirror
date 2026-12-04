@@ -52,11 +52,6 @@
 - https://github.com/jkroepke/kube-webhook-certgen/pkgs/container/kube-webhook-certgen → `kube-webhook-certgen` (tags: 1.11.2)
 - https://hub.docker.com/r/bats/bats → `bats` (tags: v1.14.0)
 - https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.46.0)
-- https://github.com/omnistrate-oss/dashboard-auth/pkgs/container/dashboard-auth → `dashboard-auth` (tags: 1.4.0)
-- https://github.com/omnistrate-oss/dashboard-api/pkgs/container/dashboard-api → `dashboard-api` (tags: 1.14.0)
-- https://github.com/omnistrate-oss/dashboard-web/pkgs/container/dashboard-web → `dashboard-web` (tags: 1.7.0)
-- https://github.com/omnistrate-oss/dashboard-metrics-scraper/pkgs/container/dashboard-metrics-scraper → `dashboard-metrics-scraper` (tags: 1.2.2)
-- https://hub.docker.com/_/kong → `kong` (tags: 3.9)
 - https://github.com/kedacore/keda/pkgs/container/keda → `keda` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver → `keda-metrics-apiserver` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks → `keda-admission-webhooks` (tags: 2.21.1)
@@ -92,7 +87,6 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `kube-prometheus-stack` 94.5.0 from `https://prometheus-community.github.io/helm-charts`
 - `grafana` 10.5.15 from `https://grafana.github.io/helm-charts`
 - `headlamp` 0.46.0 from `https://kubernetes-sigs.github.io/headlamp`
-- `kubernetes-dashboard` 7.14.0 from `https://kubernetes-retired.github.io/dashboard`
 - `keda` 2.21.1 from `https://kedacore.github.io/charts`
 - `dcgm-exporter` 4.8.1 from `https://nvidia.github.io/dcgm-exporter/helm-charts`
 
