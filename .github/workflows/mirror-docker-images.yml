@@ -482,7 +482,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/bats/bats
-      tag: v1.14.0
+      tag: "1.14.0"
       target_package: ${{ github.repository_owner }}/bats
     permissions:
       packages: write
