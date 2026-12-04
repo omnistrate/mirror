@@ -498,56 +498,6 @@ jobs:
       packages: write
       contents: read
 
-  mirror-dashboard-auth:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: ghcr.io/omnistrate-oss/dashboard-auth
-      tag: "1.4.0"
-      target_package: ${{ github.repository_owner }}/dashboard-auth
-    permissions:
-      packages: write
-      contents: read
-
-  mirror-dashboard-api:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: ghcr.io/omnistrate-oss/dashboard-api
-      tag: "1.14.0"
-      target_package: ${{ github.repository_owner }}/dashboard-api
-    permissions:
-      packages: write
-      contents: read
-
-  mirror-dashboard-web:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: ghcr.io/omnistrate-oss/dashboard-web
-      tag: "1.7.0"
-      target_package: ${{ github.repository_owner }}/dashboard-web
-    permissions:
-      packages: write
-      contents: read
-
-  mirror-dashboard-metrics-scraper:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: ghcr.io/omnistrate-oss/dashboard-metrics-scraper
-      tag: "1.2.2"
-      target_package: ${{ github.repository_owner }}/dashboard-metrics-scraper
-    permissions:
-      packages: write
-      contents: read
-
-  mirror-kong:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: docker.io/library/kong
-      tag: "3.9.5"
-      target_package: ${{ github.repository_owner }}/kong
-    permissions:
-      packages: write
-      contents: read
-
   mirror-keda:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:

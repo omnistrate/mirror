@@ -280,17 +280,6 @@ jobs:
       packages: write
       contents: read
 
-  mirror-kubernetes-dashboard-chart:
-    uses: ./.github/workflows/mirror-helm-chart.yml
-    with:
-      chart_name: kubernetes-dashboard
-      chart_version: "7.14.0"
-      chart_repo_url: https://kubernetes-retired.github.io/dashboard
-      target_package: ${{ github.repository_owner }}/charts
-    permissions:
-      packages: write
-      contents: read
-
   mirror-keda-chart:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
