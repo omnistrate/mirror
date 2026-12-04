@@ -4,7 +4,7 @@
 - https://hub.docker.com/_/busybox (tags: 1.38.0, 1.31.1)
 - https://hub.docker.com/_/alpine (tags: 3.25.0)
 - https://hub.docker.com/_/nginx (tags: 1.25, 1.25-alpine, 1.26, 1.26-alpine, 1.27, 1.27-alpine)
-- https://hub.docker.com/_/postgres (tags: 15-alpine, 17, 19.0)
+- https://hub.docker.com/_/postgres (tags: 15-alpine, 17, 18.7)
 - https://hub.docker.com/_/redis → `official-redis` (tags: 7.2, 7.4)
 - https://hub.docker.com/r/alpine/kubectl (tags: 1.37.3)
 - https://hub.docker.com/r/alpine/k8s → `alpine-k8s` (tags: 1.35.10)
