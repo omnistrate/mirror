@@ -15,7 +15,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/library/alpine
-      tag: 3.24.4
+      tag: 3.25.0
       target_package: ${{ github.repository_owner }}/alpine
     permissions:
       packages: write
@@ -75,7 +75,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/rancher/local-path-provisioner
-      tag: v0.0.37
+      tag: v0.0.38
       target_package: ${{ github.repository_owner }}/local-path-provisioner
     permissions:
       packages: write
@@ -95,7 +95,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/grafana/grafana
-      tag: 12.3.1
+      tag: 12.3.11
       target_package: ${{ github.repository_owner }}/grafana
     permissions:
       packages: write
@@ -115,7 +115,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/library/postgres
-      tag: 18.3
+      tag: 18.7
       target_package: ${{ github.repository_owner }}/postgres
     permissions:
       packages: write
@@ -177,7 +177,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/eks/aws-load-balancer-controller
-      tag: v2.17.1
+      tag: v3.7.1
       target_package: ${{ github.repository_owner }}/aws-load-balancer-controller
     permissions:
       packages: write
@@ -187,7 +187,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver
-      tag: v1.55.0
+      tag: v1.69.0
       target_package: ${{ github.repository_owner }}/aws-ebs-csi-driver
     permissions:
       packages: write
@@ -257,7 +257,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver
-      tag: v2.3.0
+      tag: v4.0.0
       target_package: ${{ github.repository_owner }}/aws-efs-csi-driver
     permissions:
       packages: write
@@ -287,7 +287,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver
-      tag: v2.3.0
+      tag: v2.9.2
       target_package: ${{ github.repository_owner }}/aws-mountpoint-s3-csi-driver
     permissions:
       packages: write
@@ -302,7 +302,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: registry.k8s.io/autoscaling/cluster-autoscaler
-      tag: v1.33.0
+      tag: v1.33.6
       target_package: ${{ github.repository_owner }}/cluster-autoscaler
     permissions:
       packages: write
@@ -312,7 +312,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: registry.k8s.io/autoscaling/cluster-autoscaler
-      tag: v1.34.2
+      tag: v1.34.6
       target_package: ${{ github.repository_owner }}/cluster-autoscaler
     permissions:
       packages: write
@@ -322,7 +322,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: registry.k8s.io/autoscaling/cluster-autoscaler
-      tag: v1.35.0
+      tag: v1.35.3
       target_package: ${{ github.repository_owner }}/cluster-autoscaler
     permissions:
       packages: write
@@ -352,7 +352,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: registry.k8s.io/external-dns/external-dns
-      tag: v0.20.0
+      tag: v0.24.0
       target_package: ${{ github.repository_owner }}/external-dns
     permissions:
       packages: write
@@ -362,7 +362,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/jetstack/cert-manager-controller
-      tag: v1.20.1
+      tag: v1.21.3
       target_package: ${{ github.repository_owner }}/cert-manager-controller
     permissions:
       packages: write
@@ -372,7 +372,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/jetstack/cert-manager-webhook
-      tag: v1.20.1
+      tag: v1.21.3
       target_package: ${{ github.repository_owner }}/cert-manager-webhook
     permissions:
       packages: write
@@ -382,7 +382,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/jetstack/cert-manager-cainjector
-      tag: v1.20.1
+      tag: v1.21.3
       target_package: ${{ github.repository_owner }}/cert-manager-cainjector
     permissions:
       packages: write
@@ -392,7 +392,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/jetstack/cert-manager-startupapicheck
-      tag: v1.20.1
+      tag: v1.21.3
       target_package: ${{ github.repository_owner }}/cert-manager-startupapicheck
     permissions:
       packages: write
@@ -402,7 +402,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/jetstack/cert-manager-acmesolver
-      tag: v1.20.1
+      tag: v1.21.3
       target_package: ${{ github.repository_owner }}/cert-manager-acmesolver
     permissions:
       packages: write
@@ -422,7 +422,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/prometheus-operator/prometheus-operator
-      tag: v0.90.1
+      tag: v0.95.2
       target_package: ${{ github.repository_owner }}/prometheus-operator
     permissions:
       packages: write
@@ -432,7 +432,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/prometheus-operator/prometheus-config-reloader
-      tag: v0.90.1
+      tag: v0.95.2
       target_package: ${{ github.repository_owner }}/prometheus-config-reloader
     permissions:
       packages: write
@@ -442,7 +442,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/prometheus/prometheus
-      tag: v3.11.1
+      tag: v3.16.0
       target_package: ${{ github.repository_owner }}/prometheus
     permissions:
       packages: write
@@ -462,7 +462,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: quay.io/thanos/thanos
-      tag: v0.41.0
+      tag: v0.42.5
       target_package: ${{ github.repository_owner }}/thanos
     permissions:
       packages: write
@@ -472,7 +472,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: ghcr.io/jkroepke/kube-webhook-certgen
-      tag: "1.8.0"
+      tag: "1.11.2"
       target_package: ${{ github.repository_owner }}/kube-webhook-certgen
     permissions:
       packages: write
@@ -482,7 +482,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/bats/bats
-      tag: v1.4.1
+      tag: v1.14.0
       target_package: ${{ github.repository_owner }}/bats
     permissions:
       packages: write
@@ -492,7 +492,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: ghcr.io/headlamp-k8s/headlamp
-      tag: v0.41.0
+      tag: v0.46.0
       target_package: ${{ github.repository_owner }}/headlamp
     permissions:
       packages: write
@@ -552,7 +552,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: ghcr.io/kedacore/keda
-      tag: "2.19.0"
+      tag: "2.21.1"
       target_package: ${{ github.repository_owner }}/keda
     permissions:
       packages: write
@@ -562,7 +562,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: ghcr.io/kedacore/keda-metrics-apiserver
-      tag: "2.19.0"
+      tag: "2.21.1"
       target_package: ${{ github.repository_owner }}/keda-metrics-apiserver
     permissions:
       packages: write
@@ -572,7 +572,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: ghcr.io/kedacore/keda-admission-webhooks
-      tag: "2.19.0"
+      tag: "2.21.1"
       target_package: ${{ github.repository_owner }}/keda-admission-webhooks
     permissions:
       packages: write
