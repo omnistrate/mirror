@@ -95,7 +95,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/grafana/grafana
-      tag: 12.3.11
+      tag: 13.3.2
       target_package: ${{ github.repository_owner }}/grafana
     permissions:
       packages: write
@@ -115,7 +115,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/library/postgres
-      tag: 18.7
+      tag: 19.0
       target_package: ${{ github.repository_owner }}/postgres
     permissions:
       packages: write

@@ -4,7 +4,7 @@
 - https://hub.docker.com/_/busybox (tags: 1.38.0, 1.31.1)
 - https://hub.docker.com/_/alpine (tags: 3.25.0)
 - https://hub.docker.com/_/nginx (tags: 1.25, 1.25-alpine, 1.26, 1.26-alpine, 1.27, 1.27-alpine)
-- https://hub.docker.com/_/postgres (tags: 15-alpine, 17, 18.7)
+- https://hub.docker.com/_/postgres (tags: 15-alpine, 17, 19.0)
 - https://hub.docker.com/_/redis → `official-redis` (tags: 7.2, 7.4)
 - https://hub.docker.com/r/alpine/kubectl (tags: 1.37.3)
 - https://hub.docker.com/r/alpine/k8s → `alpine-k8s` (tags: 1.35.10)
@@ -14,7 +14,7 @@
 - https://hub.docker.com/r/bitnamisecure/postgresql → `bitnamisecure-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `bitnamisecure-redis` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `redis` (tags: latest) *(legacy)*
-- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 12.3.11)
+- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 13.3.2)
 - https://hub.docker.com/r/grafana/grafana-image-renderer (tags: latest)
 - https://hub.docker.com/r/nginxdemos/hello → `nginxdemos-hello` (tags: 0.4)
 - https://hub.docker.com/r/omnistrate/noop → `noop` (tags: latest)
