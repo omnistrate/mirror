@@ -478,16 +478,6 @@ jobs:
       packages: write
       contents: read
 
-  mirror-bats:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: docker.io/bats/bats
-      tag: "1.14.0"
-      target_package: ${{ github.repository_owner }}/bats
-    permissions:
-      packages: write
-      contents: read
-
   mirror-headlamp:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:

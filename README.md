@@ -50,7 +50,6 @@
 - https://quay.io/prometheus/prometheus → `prometheus` (tags: v2.55.1, v3.16.0)
 - https://quay.io/thanos/thanos → `thanos` (tags: v0.42.5)
 - https://github.com/jkroepke/kube-webhook-certgen/pkgs/container/kube-webhook-certgen → `kube-webhook-certgen` (tags: 1.11.2)
-- https://hub.docker.com/r/bats/bats → `bats` (tags: 1.14.0)
 - https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.46.0)
 - https://github.com/kedacore/keda/pkgs/container/keda → `keda` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver → `keda-metrics-apiserver` (tags: 2.21.1)
