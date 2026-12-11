@@ -85,7 +85,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/amazon/aws-cli
-      tag: 2.43.2
+      tag: 2.43.7
       target_package: ${{ github.repository_owner }}/aws-cli
     permissions:
       packages: write
@@ -95,7 +95,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/grafana/grafana
-      tag: 13.3.2
+      tag: 12.4.17
       target_package: ${{ github.repository_owner }}/grafana
     permissions:
       packages: write
@@ -287,7 +287,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver
-      tag: v2.9.2
+      tag: v2.10.0
       target_package: ${{ github.repository_owner }}/aws-mountpoint-s3-csi-driver
     permissions:
       packages: write
@@ -412,7 +412,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: docker.io/nginx/nginx-ingress
-      tag: "5.8.1-alpine"
+      tag: "5.8.2-alpine"
       target_package: ${{ github.repository_owner }}/nginx-ingress
     permissions:
       packages: write
@@ -532,7 +532,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: nvcr.io/nvidia/k8s/dcgm-exporter
-      tag: 4.5.2-4.8.1-distroless
+      tag: 4.8.0-4.10.0-distroless
       target_package: ${{ github.repository_owner }}/dcgm-exporter
     permissions:
       packages: write
