@@ -9,12 +9,12 @@
 - https://hub.docker.com/r/alpine/kubectl (tags: 1.37.3)
 - https://hub.docker.com/r/alpine/k8s → `alpine-k8s` (tags: 1.35.10)
 - https://hub.docker.com/r/rancher/local-path-provisioner → `local-path-provisioner` (tags: v0.0.38)
-- https://hub.docker.com/r/amazon/aws-cli (tags: 2.43.2)
+- https://hub.docker.com/r/amazon/aws-cli (tags: 2.43.7)
 - https://hub.docker.com/r/bitnami/postgresql → `bitnami-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/postgresql → `bitnamisecure-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `bitnamisecure-redis` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `redis` (tags: latest) *(legacy)*
-- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 13.3.2)
+- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 12.4.17)
 - https://hub.docker.com/r/grafana/grafana-image-renderer (tags: latest)
 - https://hub.docker.com/r/nginxdemos/hello → `nginxdemos-hello` (tags: 0.4)
 - https://hub.docker.com/r/omnistrate/noop → `noop` (tags: latest)
@@ -44,7 +44,7 @@
 - https://ghcr.io/k8ssandra/cass-management-api → `cass-management-api` (tags: 5.0.9-ubi, 5.0.8-ubi)
 - https://hub.docker.com/r/k8ssandra/medusa → `cassandra-medusa` (tags: 0.31.1)
 - https://hub.docker.com/r/thelastpickle/cassandra-reaper → `cassandra-reaper` (tags: 5.1.0)
-- https://hub.docker.com/r/nginx/nginx-ingress → `nginx-ingress` (tags: 5.8.0)
+- https://hub.docker.com/r/nginx/nginx-ingress → `nginx-ingress` (tags: 5.8.2-alpine)
 - https://quay.io/prometheus-operator/prometheus-operator → `prometheus-operator` (tags: v0.95.2)
 - https://quay.io/prometheus-operator/prometheus-config-reloader → `prometheus-config-reloader` (tags: v0.95.2)
 - https://quay.io/prometheus/prometheus → `prometheus` (tags: v2.55.1, v3.16.0)
@@ -55,7 +55,7 @@
 - https://github.com/kedacore/keda/pkgs/container/keda → `keda` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver → `keda-metrics-apiserver` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks → `keda-admission-webhooks` (tags: 2.21.1)
-- https://catalog.ngc.nvidia.com/orgs/nvidia/teams/k8s/containers/dcgm-exporter → `dcgm-exporter` (tags: 4.5.2-4.8.1-distroless)
+- https://catalog.ngc.nvidia.com/orgs/nvidia/teams/k8s/containers/dcgm-exporter → `dcgm-exporter` (tags: 4.8.0-4.10.0-distroless)
 - https://gallery.ecr.aws/eks/aws-load-balancer-controller → `aws-load-balancer-controller` (tags: v3.7.1)
 - https://gallery.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver → `aws-ebs-csi-driver` (tags: v1.69.0)
 - https://gallery.ecr.aws/csi-components/csi-attacher → `csi-attacher` (tags: v4.13.0-eksbuild.6)
@@ -67,7 +67,7 @@
 - https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.0)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/livenessprobe → `eks-distro-csi-livenessprobe` (tags: v2.15.0-eks-1-33-9)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar → `eks-distro-csi-node-driver-registrar` (tags: v2.13.0-eks-1-33-9)
-- https://gallery.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver → `aws-mountpoint-s3-csi-driver` (tags: v2.9.2)
+- https://gallery.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver → `aws-mountpoint-s3-csi-driver` (tags: v2.10.0)
 
 ## Helm Charts
 All at `oci://ghcr.io/omnistrate/charts/`:
@@ -79,16 +79,16 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `aws-load-balancer-controller` 3.7.1 from `https://aws.github.io/eks-charts`
 - `aws-ebs-csi-driver` 2.69.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
 - `aws-efs-csi-driver` 5.0.0 from `https://kubernetes-sigs.github.io/aws-efs-csi-driver`
-- `aws-mountpoint-s3-csi-driver` 2.9.2 from `https://awslabs.github.io/mountpoint-s3-csi-driver`
+- `aws-mountpoint-s3-csi-driver` 2.10.0 from `https://awslabs.github.io/mountpoint-s3-csi-driver`
 - `cluster-autoscaler` 9.53.0 from `https://kubernetes.github.io/autoscaler`
 - `external-dns` 1.24.0 from `https://kubernetes-sigs.github.io/external-dns`
 - `cert-manager` v1.21.3 from `https://charts.jetstack.io`
-- `nginx-ingress` 2.9.0 from `https://helm.nginx.com/stable`
+- `nginx-ingress` 2.9.2 from `https://helm.nginx.com/stable`
 - `kube-prometheus-stack` 94.5.0 from `https://prometheus-community.github.io/helm-charts`
 - `grafana` 10.5.15 from `https://grafana.github.io/helm-charts`
 - `headlamp` 0.46.0 from `https://kubernetes-sigs.github.io/headlamp`
 - `keda` 2.21.1 from `https://kedacore.github.io/charts`
-- `dcgm-exporter` 4.8.1 from `https://nvidia.github.io/dcgm-exporter/helm-charts`
+- `dcgm-exporter` 4.10.0 from `https://nvidia.github.io/dcgm-exporter/helm-charts`
 
 Created to avoid throttling from public upstream registries.
 
