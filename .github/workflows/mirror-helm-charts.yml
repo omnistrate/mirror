@@ -161,7 +161,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: aws-mountpoint-s3-csi-driver
-      chart_version: "2.9.2"
+      chart_version: "2.10.0"
       chart_repo_url: https://awslabs.github.io/mountpoint-s3-csi-driver
       target_package: ${{ github.repository_owner }}/charts
     permissions:
@@ -240,7 +240,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: nginx-ingress
-      chart_version: "2.9.1"
+      chart_version: "2.9.2"
       chart_repo_url: https://helm.nginx.com/stable
       target_package: ${{ github.repository_owner }}/charts
     permissions:
@@ -295,7 +295,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: dcgm-exporter
-      chart_version: "4.8.1"
+      chart_version: "4.10.0"
       chart_repo_url: https://nvidia.github.io/dcgm-exporter/helm-charts
       target_package: ${{ github.repository_owner }}/charts
     permissions:
