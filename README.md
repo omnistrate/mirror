@@ -14,7 +14,7 @@
 - https://hub.docker.com/r/bitnamisecure/postgresql → `bitnamisecure-postgresql` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `bitnamisecure-redis` (tags: latest)
 - https://hub.docker.com/r/bitnamisecure/redis → `redis` (tags: latest) *(legacy)*
-- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 12.4.17)
+- https://hub.docker.com/r/grafana/grafana (tags: 11.4.0, 12.4.18)
 - https://hub.docker.com/r/grafana/grafana-image-renderer (tags: latest)
 - https://hub.docker.com/r/nginxdemos/hello → `nginxdemos-hello` (tags: 0.4)
 - https://hub.docker.com/r/omnistrate/noop → `noop` (tags: latest)
@@ -98,3 +98,14 @@ including OCI 1.1 referrers such as signatures, SBOMs, and attestations. Existin
 target tags are revisited by their immutable digest so missing referrers can be
 backfilled without moving the tag when its upstream tag changes. Charts sourced
 from HTTP Helm repositories do not have an OCI referrer graph to preserve.
+
+## Patched images
+
+Some upstream images ship base packages whose Critical or High CVEs are already
+fixed in their distribution. `build-patched-images.yml` rebuilds those images
+with the package updates applied and publishes them next to the mirrored tags.
+Pull requests build and scan the image with Grype and fail on fixable Critical
+or High findings. A published tag is never overwritten: bump the `-patch<N>`
+suffix to rebuild with newer packages.
+
+- `grafana` → `12.4.18-patch1`, from `docker.io/grafana/grafana:12.4.18` with `apk upgrade` ([Dockerfile](images/grafana/Dockerfile))
