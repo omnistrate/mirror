@@ -96,8 +96,15 @@ if [[ "$1 $2" == "image copy" ]]; then
     count=$(<"$count_file")
   fi
   printf '%s\n' "$((count + 1))" > "$count_file"
-  [[ "$FAKE_COPY_STATUS" == "success" ]]
-  exit
+  case "$FAKE_COPY_STATUS" in
+    success)
+      exit 0
+      ;;
+    rate-limited)
+      echo "copy failed, error getting source: failed to get manifest: request failed: rate limit exceeded [http 429]" >&2
+      ;;
+  esac
+  exit 1
 fi
 
 echo "unexpected regctl command: $*" >&2
@@ -231,6 +238,29 @@ configure_docker_refs
 export FAKE_COPY_STATUS=failure
 run_case failure "$DOCKER_SCRIPT" "$TMP_DIR/docker-retries.out"
 assert_copy_count 5
+
+reset_case
+configure_docker_refs
+export FAKE_TARGET_INITIAL=existing
+export FAKE_COPY_STATUS=rate-limited
+run_case success "$DOCKER_SCRIPT" "$TMP_DIR/docker-backfill-rate-limited.out"
+assert_copy_count 5
+grep -Fq "::warning::Source rate limited the referrer backfill for ${FAKE_TARGET_REF}" "$TMP_DIR/docker-backfill-rate-limited.out"
+
+reset_case
+configure_docker_refs
+export FAKE_COPY_STATUS=rate-limited
+run_case failure "$DOCKER_SCRIPT" "$TMP_DIR/docker-new-target-rate-limited.out"
+assert_copy_count 5
+grep -Fq "Failed after 5 attempts" "$TMP_DIR/docker-new-target-rate-limited.out"
+
+reset_case
+configure_docker_refs
+export FAKE_TARGET_INITIAL=existing
+export FAKE_COPY_STATUS=failure
+run_case failure "$DOCKER_SCRIPT" "$TMP_DIR/docker-backfill-failure.out"
+assert_copy_count 5
+grep -Fq "Failed after 5 attempts" "$TMP_DIR/docker-backfill-failure.out"
 
 reset_case
 configure_docker_refs

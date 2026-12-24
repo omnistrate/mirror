@@ -47,12 +47,15 @@ jobs:
           TARGET_REF="${REGISTRY}/${TARGET_PACKAGE}:${VERSION}"
           MAX_RETRIES=5
           BASE_DELAY=15
+          BACKFILL_ONLY=false
+          RATE_LIMITED_BACKFILL=false
 
           if TARGET_DIGEST=$(regctl image digest "$TARGET_REF" 2>&1); then
             # Preserve the digest already published under the target tag. The
             # upstream tag may have moved since it was first mirrored.
             SOURCE_REF="${SOURCE_IMAGE}@${TARGET_DIGEST}"
             EXPECTED_DIGEST="$TARGET_DIGEST"
+            BACKFILL_ONLY=true
             echo "Target already exists at ${TARGET_DIGEST}; backfilling referrers from the immutable source digest."
 
             if SOURCE_DIGEST=$(regctl image digest "$SOURCE_REF" 2>&1); then
@@ -85,14 +88,20 @@ jobs:
 
           for i in $(seq 1 $MAX_RETRIES); do
             echo "Attempt $i of $MAX_RETRIES..."
-            if regctl image copy --referrers --force-recursive "$SOURCE_REF" "$TARGET_REF"; then
+            if COPY_OUTPUT=$(regctl image copy --referrers --force-recursive "$SOURCE_REF" "$TARGET_REF" 2>&1); then
+              echo "$COPY_OUTPUT"
               echo "Successfully copied image and OCI referrers"
               break
             else
+              echo "$COPY_OUTPUT"
               if [ $i -lt $MAX_RETRIES ]; then
                 DELAY=$((BASE_DELAY * (2 ** (i - 1))))
                 echo "Copy failed (possibly rate limited), retrying in ${DELAY}s..."
                 sleep $DELAY
+              elif [ "$BACKFILL_ONLY" = true ] && [[ "$COPY_OUTPUT" == *"[http 429]"* ]]; then
+                # The tag is already mirrored; only the referrer backfill was
+                # refused. The next run retries it.
+                RATE_LIMITED_BACKFILL=true
               else
                 echo "Failed after $MAX_RETRIES attempts"
                 exit 1
@@ -104,4 +113,8 @@ jobs:
           if [ "$MIRRORED_DIGEST" != "$EXPECTED_DIGEST" ]; then
             echo "Mirrored digest $MIRRORED_DIGEST does not match expected digest $EXPECTED_DIGEST"
             exit 1
+          fi
+
+          if [ "$RATE_LIMITED_BACKFILL" = true ]; then
+            echo "::warning::Source rate limited the referrer backfill for ${TARGET_REF} after $MAX_RETRIES attempts; the tag is already mirrored at ${EXPECTED_DIGEST}, so the next run retries the backfill."
           fi
