@@ -150,7 +150,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: aws-efs-csi-driver
-      chart_version: "5.0.0"
+      chart_version: "5.0.1"
       chart_repo_url: https://kubernetes-sigs.github.io/aws-efs-csi-driver
       target_package: ${{ github.repository_owner }}/charts
     permissions:

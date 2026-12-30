@@ -63,7 +63,7 @@
 - https://gallery.ecr.aws/csi-components/csi-snapshotter → `csi-snapshotter` (tags: v8.7.0-eksbuild.5)
 - https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.0-eksbuild.6)
 - https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.0-eksbuild.6)
-- https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.0)
+- https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.1)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/livenessprobe → `eks-distro-csi-livenessprobe` (tags: v2.15.0-eks-1-33-9)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar → `eks-distro-csi-node-driver-registrar` (tags: v2.13.0-eks-1-33-9)
 - https://gallery.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver → `aws-mountpoint-s3-csi-driver` (tags: v2.10.0)
@@ -77,7 +77,7 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `common` 2.2.0 from `oci://registry-1.docker.io/cloudpirates`
 - `aws-load-balancer-controller` 3.7.1 from `https://aws.github.io/eks-charts`
 - `aws-ebs-csi-driver` 2.69.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
-- `aws-efs-csi-driver` 5.0.0 from `https://kubernetes-sigs.github.io/aws-efs-csi-driver`
+- `aws-efs-csi-driver` 5.0.1 from `https://kubernetes-sigs.github.io/aws-efs-csi-driver`
 - `aws-mountpoint-s3-csi-driver` 2.10.0 from `https://awslabs.github.io/mountpoint-s3-csi-driver`
 - `cluster-autoscaler` 9.53.0 from `https://kubernetes.github.io/autoscaler`
 - `external-dns` 1.24.0 from `https://kubernetes-sigs.github.io/external-dns`
