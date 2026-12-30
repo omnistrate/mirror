@@ -50,19 +50,19 @@
 - https://quay.io/prometheus/prometheus → `prometheus` (tags: v2.55.1, v3.16.0)
 - https://quay.io/thanos/thanos → `thanos` (tags: v0.42.5)
 - https://github.com/jkroepke/kube-webhook-certgen/pkgs/container/kube-webhook-certgen → `kube-webhook-certgen` (tags: 1.11.2)
-- https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.46.0)
+- https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.47.0)
 - https://github.com/kedacore/keda/pkgs/container/keda → `keda` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver → `keda-metrics-apiserver` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks → `keda-admission-webhooks` (tags: 2.21.1)
 - https://catalog.ngc.nvidia.com/orgs/nvidia/teams/k8s/containers/dcgm-exporter → `dcgm-exporter` (tags: 4.8.0-4.10.0-distroless)
 - https://gallery.ecr.aws/eks/aws-load-balancer-controller → `aws-load-balancer-controller` (tags: v3.7.1)
-- https://gallery.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver → `aws-ebs-csi-driver` (tags: v1.69.0)
-- https://gallery.ecr.aws/csi-components/csi-attacher → `csi-attacher` (tags: v4.13.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-provisioner → `csi-provisioner` (tags: v6.4.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-resizer → `csi-resizer` (tags: v2.3.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-snapshotter → `csi-snapshotter` (tags: v8.7.0-eksbuild.5)
-- https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.0-eksbuild.6)
+- https://gallery.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver → `aws-ebs-csi-driver` (tags: v1.70.0)
+- https://gallery.ecr.aws/csi-components/csi-attacher → `csi-attacher` (tags: v4.13.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-provisioner → `csi-provisioner` (tags: v6.4.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-resizer → `csi-resizer` (tags: v2.3.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-snapshotter → `csi-snapshotter` (tags: v8.7.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.1-eksbuild.1)
 - https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.1)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/livenessprobe → `eks-distro-csi-livenessprobe` (tags: v2.15.0-eks-1-33-9)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar → `eks-distro-csi-node-driver-registrar` (tags: v2.13.0-eks-1-33-9)
@@ -76,7 +76,7 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `postgres` 0.18.3, 0.23.0 from `oci://registry-1.docker.io/cloudpirates`
 - `common` 2.2.0 from `oci://registry-1.docker.io/cloudpirates`
 - `aws-load-balancer-controller` 3.7.1 from `https://aws.github.io/eks-charts`
-- `aws-ebs-csi-driver` 2.69.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
+- `aws-ebs-csi-driver` 2.70.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
 - `aws-efs-csi-driver` 5.0.1 from `https://kubernetes-sigs.github.io/aws-efs-csi-driver`
 - `aws-mountpoint-s3-csi-driver` 2.10.0 from `https://awslabs.github.io/mountpoint-s3-csi-driver`
 - `cluster-autoscaler` 9.53.0 from `https://kubernetes.github.io/autoscaler`
@@ -85,7 +85,7 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `nginx-ingress` 2.9.2 from `https://helm.nginx.com/stable`
 - `kube-prometheus-stack` 94.5.0 from `https://prometheus-community.github.io/helm-charts`
 - `grafana` 10.5.15 from `https://grafana.github.io/helm-charts`
-- `headlamp` 0.46.0 from `https://kubernetes-sigs.github.io/headlamp`
+- `headlamp` 0.47.0 from `https://kubernetes-sigs.github.io/headlamp`
 - `keda` 2.21.1 from `https://kedacore.github.io/charts`
 - `dcgm-exporter` 4.10.0 from `https://nvidia.github.io/dcgm-exporter/helm-charts`
 
