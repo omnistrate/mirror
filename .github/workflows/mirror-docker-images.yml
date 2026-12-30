@@ -257,7 +257,7 @@ jobs:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
       source_image: public.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver
-      tag: v4.0.0
+      tag: v4.0.1
       target_package: ${{ github.repository_owner }}/aws-efs-csi-driver
     permissions:
       packages: write
