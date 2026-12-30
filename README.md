@@ -56,13 +56,13 @@
 - https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks → `keda-admission-webhooks` (tags: 2.21.1)
 - https://catalog.ngc.nvidia.com/orgs/nvidia/teams/k8s/containers/dcgm-exporter → `dcgm-exporter` (tags: 4.8.0-4.10.0-distroless)
 - https://gallery.ecr.aws/eks/aws-load-balancer-controller → `aws-load-balancer-controller` (tags: v3.7.1)
-- https://gallery.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver → `aws-ebs-csi-driver` (tags: v1.69.0)
-- https://gallery.ecr.aws/csi-components/csi-attacher → `csi-attacher` (tags: v4.13.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-provisioner → `csi-provisioner` (tags: v6.4.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-resizer → `csi-resizer` (tags: v2.3.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/csi-snapshotter → `csi-snapshotter` (tags: v8.7.0-eksbuild.5)
-- https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.0-eksbuild.6)
-- https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.0-eksbuild.6)
+- https://gallery.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver → `aws-ebs-csi-driver` (tags: v1.70.0)
+- https://gallery.ecr.aws/csi-components/csi-attacher → `csi-attacher` (tags: v4.13.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-provisioner → `csi-provisioner` (tags: v6.4.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-resizer → `csi-resizer` (tags: v2.3.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-snapshotter → `csi-snapshotter` (tags: v8.7.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.1-eksbuild.1)
+- https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.1-eksbuild.1)
 - https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.0)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/livenessprobe → `eks-distro-csi-livenessprobe` (tags: v2.15.0-eks-1-33-9)
 - https://gallery.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar → `eks-distro-csi-node-driver-registrar` (tags: v2.13.0-eks-1-33-9)
@@ -76,7 +76,7 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `postgres` 0.18.3, 0.23.0 from `oci://registry-1.docker.io/cloudpirates`
 - `common` 2.2.0 from `oci://registry-1.docker.io/cloudpirates`
 - `aws-load-balancer-controller` 3.7.1 from `https://aws.github.io/eks-charts`
-- `aws-ebs-csi-driver` 2.69.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
+- `aws-ebs-csi-driver` 2.70.0 from `https://kubernetes-sigs.github.io/aws-ebs-csi-driver`
 - `aws-efs-csi-driver` 5.0.0 from `https://kubernetes-sigs.github.io/aws-efs-csi-driver`
 - `aws-mountpoint-s3-csi-driver` 2.10.0 from `https://awslabs.github.io/mountpoint-s3-csi-driver`
 - `cluster-autoscaler` 9.53.0 from `https://kubernetes.github.io/autoscaler`

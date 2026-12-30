@@ -139,7 +139,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: aws-ebs-csi-driver
-      chart_version: "2.69.0"
+      chart_version: "2.70.0"
       chart_repo_url: https://kubernetes-sigs.github.io/aws-ebs-csi-driver
       target_package: ${{ github.repository_owner }}/charts
     permissions:
