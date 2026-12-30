@@ -50,7 +50,7 @@
 - https://quay.io/prometheus/prometheus → `prometheus` (tags: v2.55.1, v3.16.0)
 - https://quay.io/thanos/thanos → `thanos` (tags: v0.42.5)
 - https://github.com/jkroepke/kube-webhook-certgen/pkgs/container/kube-webhook-certgen → `kube-webhook-certgen` (tags: 1.11.2)
-- https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.46.0)
+- https://github.com/headlamp-k8s/headlamp/pkgs/container/headlamp → `headlamp` (tags: v0.47.0)
 - https://github.com/kedacore/keda/pkgs/container/keda → `keda` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver → `keda-metrics-apiserver` (tags: 2.21.1)
 - https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks → `keda-admission-webhooks` (tags: 2.21.1)
@@ -85,7 +85,7 @@ All at `oci://ghcr.io/omnistrate/charts/`:
 - `nginx-ingress` 2.9.2 from `https://helm.nginx.com/stable`
 - `kube-prometheus-stack` 94.5.0 from `https://prometheus-community.github.io/helm-charts`
 - `grafana` 10.5.15 from `https://grafana.github.io/helm-charts`
-- `headlamp` 0.46.0 from `https://kubernetes-sigs.github.io/headlamp`
+- `headlamp` 0.47.0 from `https://kubernetes-sigs.github.io/headlamp`
 - `keda` 2.21.1 from `https://kedacore.github.io/charts`
 - `dcgm-exporter` 4.10.0 from `https://nvidia.github.io/dcgm-exporter/helm-charts`
 
