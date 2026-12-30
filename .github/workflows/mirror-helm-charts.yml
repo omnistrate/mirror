@@ -273,7 +273,7 @@ jobs:
     uses: ./.github/workflows/mirror-helm-chart.yml
     with:
       chart_name: headlamp
-      chart_version: "0.46.0"
+      chart_version: "0.47.0"
       chart_repo_url: https://kubernetes-sigs.github.io/headlamp
       target_package: ${{ github.repository_owner }}/charts
     permissions:
