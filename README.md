@@ -64,8 +64,6 @@
 - https://gallery.ecr.aws/csi-components/csi-node-driver-registrar → `csi-node-driver-registrar` (tags: v2.18.1-eksbuild.1)
 - https://gallery.ecr.aws/csi-components/livenessprobe → `csi-livenessprobe` (tags: v2.20.1-eksbuild.1)
 - https://gallery.ecr.aws/efs-csi-driver/amazon/aws-efs-csi-driver → `aws-efs-csi-driver` (tags: v4.0.1)
-- https://gallery.ecr.aws/eks-distro/kubernetes-csi/livenessprobe → `eks-distro-csi-livenessprobe` (tags: v2.15.0-eks-1-33-9)
-- https://gallery.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar → `eks-distro-csi-node-driver-registrar` (tags: v2.13.0-eks-1-33-9)
 - https://gallery.ecr.aws/mountpoint-s3-csi-driver/aws-mountpoint-s3-csi-driver → `aws-mountpoint-s3-csi-driver` (tags: v2.10.0)
 
 ## Helm Charts
