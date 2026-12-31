@@ -263,26 +263,6 @@ jobs:
       packages: write
       contents: read
 
-  mirror-eks-distro-csi-livenessprobe:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: public.ecr.aws/eks-distro/kubernetes-csi/livenessprobe
-      tag: v2.15.0-eks-1-33-9
-      target_package: ${{ github.repository_owner }}/eks-distro-csi-livenessprobe
-    permissions:
-      packages: write
-      contents: read
-
-  mirror-eks-distro-csi-node-driver-registrar:
-    uses: ./.github/workflows/mirror-docker-image.yml
-    with:
-      source_image: public.ecr.aws/eks-distro/kubernetes-csi/node-driver-registrar
-      tag: v2.13.0-eks-1-33-9
-      target_package: ${{ github.repository_owner }}/eks-distro-csi-node-driver-registrar
-    permissions:
-      packages: write
-      contents: read
-
   mirror-aws-mountpoint-s3-csi-driver:
     uses: ./.github/workflows/mirror-docker-image.yml
     with:
